@@ -1,5 +1,5 @@
 {
-  "name": "top-js-template",
+  "name": "top-weather-app",
   "version": "1.0.0",
   "description": "My first Template",
   "main": "index.js",
@@ -42,5 +42,8 @@
     "webpack-cli": "^7.0.2",
     "webpack-dev-server": "^5.2.3",
     "webpack-merge": "^6.0.1"
+  },
+  "dependencies": {
+    "date-fns": "^4.4.0"
   }
 }
