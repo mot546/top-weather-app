@@ -3,9 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Weather</title>
 </head>
-<body>
-    
+<body>  
+    <div class="details">
+        <p class="title">City: <span class="data"  id="resolvedAddress" ></span></p>
+        <div class="temp-feels-like">
+            <p class="title">Temperature: <span class="data" id="temp"></span></p>
+            <p class="title">Feels Like:<span class="data" id="feelslike"></span></p>
+        </div>
+        <p class="title">Conditions: <span class="data" id="conditions"></span></p>
+        <p class="title">Wind Speed: <span class="data" id="windspeed"></span></p>
+        <p class="title">Description: <span class="data" id="description"></span></p>
+    </div>
+    <div class="search-box">
+        <h2>What's  the weather like In?</h2>
+        <input type="search" name="search" id="search" placeholder="tokyo">
+        <button type="button">search</button>
+        <button type="button">own location</button>
+    </div>
 </body>
 </html>
