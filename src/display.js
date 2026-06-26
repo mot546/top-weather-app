@@ -1,17 +1,20 @@
 import {format} from 'date-fns';
 
 export default function renderData(weatherData){
-    console.table(weatherData.days[0]);
     let value;
     const spanData = document.querySelectorAll('.data');
 
-    for (let eachSpan of spanData){
+
+    Array.from(spanData).forEach((eachSpan) => {
+        
         value = eachSpan.id
-        if(weatherData.hasOwnProperty(value)){
-            eachSpan.innerHTML = weatherData[value];
+        if(Object.prototype.hasOwnProperty.call(weatherData, value)){
+            // eslint-disable-next-line no-param-reassign
+            eachSpan.textContent = weatherData[value];
         }
-        else if(weatherData.days[0].hasOwnProperty(value)){
-            eachSpan.innerHTML = weatherData.days[0][value];
+        else if(Object.prototype.hasOwnProperty.call(weatherData.days[0], value)){
+            // eslint-disable-next-line no-param-reassign
+            eachSpan.textContent = weatherData.days[0][value];
         }
-    }
+    });
 }

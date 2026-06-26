@@ -1,5 +1,4 @@
 import {format} from 'date-fns';
-import renderData from './display.js';
 
 export default async function retrieveData(location){
 
@@ -10,7 +9,3 @@ const url = await fetch(`https://weather.visualcrossing.com/VisualCrossingWebSer
 const weatherData = await url.json();
 return weatherData;
 }
-retrieveData('rosario%20cavite')
-    .then(weatherData => {
-        renderData(weatherData);
-    });
