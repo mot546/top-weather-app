@@ -1,6 +1,2 @@
-# top-js-template
-My first Template 
-
-webpack
-lint airbnb
-prettier
+#Weather APP
+A Project for The Odin Project
