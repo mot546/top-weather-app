@@ -4,15 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css">
     <title>Weather</title>
 </head>
 <body>  
-    <div class="details">
+    <div class="details hidden">
         <p class="title">City: <span class="data"  id="resolvedAddress" ></span></p>
         <div class="temp-feels-like">
-            <p class="title">Temperature: <span class="data" id="temp"></span></p>
-            <p class="title">Feels Like:<span class="data" id="feelslike"></span></p>
+            <p class="title">Temperature: <span class="data" id="temp"></span>°F</p>
+            <p class="title">Feels Like: <span class="data" id="feelslike"></span>°F</p>
         </div>
         <p class="title">Conditions: <span class="data" id="conditions"></span></p>
         <p class="title">Wind Speed: <span class="data" id="windspeed"></span></p>
@@ -24,5 +23,6 @@
         <button type="button" class="search-button">search</button>
         <button type="button" class="own-loc">own location</button>
     </div>
+    <div id="loading" class="loading hidden">Loading Weather...</div>a
 </body>
 </html>
